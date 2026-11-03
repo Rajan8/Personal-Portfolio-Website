@@ -344,32 +344,14 @@ footer { border-top: 1px solid var(--border); padding: 56px 0 28px; font-size: 1
 
 @media (max-width: 760px) {
   .hero-grid, .contact-grid, .about-grid { grid-template-columns: 1fr; }
-  .hero-grid { gap: 32px; }
-  .hero { padding: 64px 0 56px; }
   .photo-frame { max-width: 320px; }
   .card-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: 1fr; }
-  .nav-inner { flex-wrap: wrap; row-gap: 8px; padding: 12px 20px; }
-  nav.links {
-    flex: 1 1 100%;
-    justify-content: space-between;
-    min-width: 0;
-    gap: 8px;
-    overflow-x: auto;
-    padding: 2px 0;
-    scrollbar-width: thin;
-    font-size: 12px;
-  }
-  nav.links a { flex: 0 0 auto; }
-  section { padding: 56px 0; scroll-margin-top: 96px; }
+  nav.links { gap: 16px; }
+  .nav-inner { padding: 16px 20px; }
+  section { padding: 56px 0; }
   .tl-item { grid-template-columns: 1fr; gap: 6px; }
   footer .wrap { flex-direction: column; gap: 8px; }
-  .spec-head { flex-wrap: wrap; gap: 6px 12px; }
-  .spec-media { height: clamp(200px, 65vw, 280px); }
-  .readout .row { gap: 12px; }
-  .readout .row span:last-child { overflow-wrap: anywhere; }
-  .contact-row .value { min-width: 0; overflow-wrap: anywhere; text-align: right; }
-  .field input, .field textarea { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -382,6 +364,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 /* Helper classes for previously-inline styles */
 .btn-row--spaced { margin-top: 28px; }
+.cad-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 36px;
+  padding: 24px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--panel);
+}
+.cad-callout h2 { font-size: 21px; margin: 4px 0 8px; }
+.cad-callout .desc { color: var(--ink-secondary); margin: 0; }
 .about-title { font-size: clamp(30px,4vw,42px); margin-top: 12px; max-width: 20ch; }
 .lede--spaced { margin-top: 18px; }
 .projects-title { font-size: clamp(30px,4vw,42px); margin-top: 12px; max-width: 22ch; }
@@ -408,24 +403,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .gear-2 { bottom: -18px; left: 6%; transform: rotate(18deg) scale(0.9); }
 
 @media (max-width: 760px) {
+  .cad-callout { align-items: flex-start; flex-direction: column; }
   .gear { width: 96px; height: 96px; opacity: 0.06; }
-  .gear-1 { right: 6%; top: 4px; }
+  .gear-1 { right: 4%; top: 4px; }
   .gear-2 { left: 4%; bottom: -8px; }
   .spec-content { padding: 20px 18px; }
   .spec-head { margin-left: -1px; margin-right: -1px; padding-left: 18px; padding-right: 18px; left: -1px; width: calc(100% + 2px); }
-}
-
-@media (max-width: 480px) {
-  .wrap { padding: 0 20px; }
-  .hero h1 { font-size: clamp(32px, 8.8vw, 38px); }
-  .lede { font-size: 17px; }
-  .section-head { margin-bottom: 32px; }
-  section { padding: 48px 0; }
-  .hero { padding: 56px 0 48px; }
-  .hero-grid { gap: 28px; }
-  .card-grid--spaced { margin-top: 32px; }
-  .contact-grid--spaced { margin-top: 36px; }
-  .btn { min-height: 44px; }
 }
 
 </style>
@@ -475,6 +458,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
       <div class="btn-row btn-row--spaced">
         <a class="btn btn-primary" href="#projects">View projects</a>
         <a class="btn" href="assets/Rajan_Lamichhane_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        <a class="btn" href="cad-portfolio.html">CAD portfolio</a>
       </div>
     </div>
     <div class="photo-frame">
@@ -793,6 +777,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
         </div>
       </div>
 
+    </div>
+    <div class="cad-callout">
+      <div>
+        <p class="eyebrow">CAD portfolio</p>
+        <h2>Mechanical design, in its own space.</h2>
+        <p class="desc">Explore CAD work and design previews for my robotics projects.</p>
+      </div>
+      <a class="btn btn-primary" href="cad-portfolio.html">Open CAD portfolio</a>
     </div>
   </div>
 </section>
