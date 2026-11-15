@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Smart Safety Helmet — Rajan Lamichhane</title>
+<meta name="description" content="Case study: a smart safety helmet with GPS, vitals sensing, LoRa, geofencing, fall detection and ML alerts. Selected for Techfest, IIT Bombay." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+<link rel="apple-touch-icon" href="assets/images/favicon.svg" />
+<script>document.documentElement.classList.add('js');</script>
+<link rel="canonical" href="https://www.rajan-lamichhane.com.np/project-smart-helmet.html" />
+<meta name="theme-color" content="#FAFAF8" />
+<meta name="author" content="Rajan Lamichhane" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.rajan-lamichhane.com.np/project-smart-helmet.html" />
+<meta property="og:title" content="Smart Safety Helmet — Rajan Lamichhane" />
+<meta property="og:description" content="Case study: a smart safety helmet with GPS, vitals sensing, LoRa, geofencing, fall detection and ML alerts. Selected for Techfest, IIT Bombay." />
+<meta property="og:image" content="https://www.rajan-lamichhane.com.np/assets/images/optimized/rajan-photo-og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html#top"><span class="dot"></span>Rajan Lamichhane</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="links" id="site-links" aria-label="Main navigation">
+      <a href="index.html#top">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#achievements">Achievements</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects" aria-current="page">Projects</a>
+      <a href="cad-portfolio.html">CAD</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<section class="proj-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="index.html#projects">Projects</a><span>/</span><span>Smart safety helmet</span></nav>
+    <div class="proj-hero-grid">
+      <div>
+        <p class="eyebrow">Helmet / IoT + ML · Case study</p>
+        <h1 class="proj-title">Smart safety helmet</h1>
+        <p class="lede">A wearable safety system for industrial workers that tracks health and location in real time, works without internet, and raises an alert before a bad situation becomes an accident.</p>
+        <div class="tag-row"><span class="tag">GPS</span><span class="tag">vitals sensors</span><span class="tag">LoRa</span><span class="tag">geofencing</span><span class="tag">fall detection</span><span class="tag">ML</span></div>
+      </div>
+      <div class="readout">
+        <div class="row"><span>Status</span><span class="ok">Competed — Techfest IIT-B</span></div>
+        <div class="row"><span>Type</span><span>Team project</span></div>
+        <div class="row"><span>My role</span><span>Hardware &amp; sensor design, ML pipeline</span></div>
+        <div class="row"><span>Comms</span><span>LoRa (no internet needed)</span></div>
+        <div class="row"><span>Tools</span><span>Fusion 360 · sensors · ML</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <figure class="proj-cover">
+      <img src="assets/images/optimized/safety-helmet.webp" width="700" height="582" alt="The smart safety helmet prototype with its electronics module" fetchpriority="high">
+      <figcaption>Working prototype of the smart safety helmet.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap proj-body">
+    <nav class="proj-toc" aria-label="On this page">
+      <a href="#problem">01 · Problem</a>
+      <a href="#design">02 · Design</a>
+      <a href="#build">03 · Build</a>
+      <a href="#result">04 · Result</a>
+    </nav>
+    <div>
+      <article class="proj-step" id="problem">
+        <p class="step-num">01 · Problem</p>
+        <h2>Workers in remote, risky sites can't always call for help.</h2>
+        <p>On industrial and remote job sites, a fall, a health emergency or someone wandering out of a safe area can go unnoticed until it's too late. Phone coverage is often weak or missing, so a safety system can't rely on the internet to raise the alarm.</p>
+        <p>The goal was a helmet workers already wear that could watch over them on its own: knowing where they are, how their body is doing, and when something looks wrong.</p>
+      </article>
+
+      <article class="proj-step" id="design">
+        <p class="step-num">02 · Design</p>
+        <h2>Sensors on the worker, electronics on the helmet.</h2>
+        <p>I designed the hardware and sensor system, combining location tracking with vitals sensing worn by the user.</p>
+        <ul class="spec-list">
+          <li><strong>Location:</strong> GPS module for real-time worker position.</li>
+          <li><strong>Health:</strong> vitals sensors such as heart rate, worn by the user.</li>
+          <li><strong>Connectivity:</strong> LoRa radio so the helmet stays connected in remote areas with no internet access.</li>
+          <li><strong>Housing:</strong> a custom electronics holder, modelled in Fusion 360, that mounts to the back of the helmet. Its curved profile sits against the shell so the electronics become part of the helmet rather than a loose add-on.</li>
+        </ul>
+        <div class="proj-gallery proj-gallery--single">
+          <figure>
+            <img src="assets/images/optimized/cad-helmet-holder.webp" loading="lazy" decoding="async" alt="CAD render of the curved electronics holder that mounts to the back of the helmet">
+            <figcaption>CAD of the electronics holder for the back of the helmet.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="proj-step" id="build">
+        <p class="step-num">03 · Build</p>
+        <h2>Safety features that act on the data.</h2>
+        <ul class="spec-list">
+          <li><strong>Geofencing:</strong> flags when a worker moves outside a designated safe zone.</li>
+          <li><strong>SOS button and fall detection:</strong> notify others immediately in an emergency.</li>
+          <li><strong>Machine learning:</strong> I contributed to a pipeline that uses the live sensor data to predict and alert on abnormalities or accidents in real time.</li>
+        </ul>
+        <!-- TODO: add a photo of the electronics / wiring, a short demo video, or a GitHub link here. -->
+      </article>
+
+      <article class="proj-step" id="result">
+        <p class="step-num">04 · Result</p>
+        <h2>Selected to compete at Techfest, IIT Bombay.</h2>
+        <div class="result-box">
+          <h3>Outcome</h3>
+          <p>The helmet passed the selection round to compete at Techfest, IIT Bombay's annual science and technology festival.</p>
+        </div>
+        <div class="metric-row">
+          <div class="metric"><b>0</b><span>Internet required</span></div>
+          <div class="metric"><b>IIT-B</b><span>Techfest selection</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap proj-pager">
+    <a href="project-robotics-outreach.html"><span class="dir">← Previous</span><span class="name">Robotics mentorship &amp; outreach</span></a>
+    <a class="next" href="project-robotic-arm.html"><span class="dir">Next →</span><span class="name">Industrial robotic arm</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <!-- decorative gear -->
+    <svg class="gear gear-2" viewBox="0 0 100 100" aria-hidden="true">
+      <g>
+        <g fill="var(--accent-bright)">
+          <g transform="rotate(0 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(60 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(120 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(180 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(240 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(300 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+        </g>
+        <circle cx="50" cy="50" r="22" fill="var(--panel)"/>
+        <circle cx="50" cy="50" r="10" fill="var(--accent)"/>
+      </g>
+    </svg>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="logo" href="index.html#top"><span class="dot"></span>Rajan Lamichhane</a>
+        <p class="footer-tagline">Robotics &amp; mechatronics engineer, building hardware and teaching it forward from Pokhara, Nepal.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Site</h4>
+        <a href="index.html#top">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#achievements">Achievements</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="cad-portfolio.html">CAD portfolio</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact</h4>
+        <a href="mailto:rajanlami8@gmail.com">rajanlami8@gmail.com</a>
+        <a href="tel:+9779814111921">+977 981-411-1921</a>
+        <a href="https://linkedin.com/in/rajan0/" target="_blank" rel="noopener">linkedin.com/in/rajan0</a>
+        <a href="https://github.com/Rajan8" target="_blank" rel="noopener">github.com/Rajan8</a>
+        <span class="footer-static">Pokhara, Nepal</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Rajan Lamichhane</span>
+      <span>Built with Fusion 360 energy, not much sleep.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="main.js" defer></script>
+
+</body>
+</html>

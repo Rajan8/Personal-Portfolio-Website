@@ -1,195 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CAD Portfolio — Rajan Lamichhane</title>
-  <meta name="description" content="CAD portfolio of Rajan Lamichhane, featuring mechanical designs, robotics assemblies, enclosures, and 3D logo models.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    .cad-hero { padding: 80px 0 52px; }
-    .cad-title { font-size: clamp(36px, 6vw, 58px); margin: 12px 0 18px; }
-    .cad-intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; }
-    .cad-intro-copy { max-width: 680px; }
-    .cad-intro .lede { margin-top: 16px; }
-    .cad-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 32px; }
-    .cad-card { border: 1px solid var(--border-strong); border-radius: 8px; background: var(--panel); overflow: hidden; }
-    .cad-preview { height: 300px; padding: 16px; background: #2f3540; border-bottom: 1px solid var(--border); }
-    .cad-preview img { width: 100%; height: 100%; object-fit: contain; }
-    .cad-preview--set { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 12px; }
-    .cad-preview--set figure { display: flex; flex-direction: column; min-width: 0; margin: 0; background: #252b35; border: 1px solid rgba(255, 255, 255, .12); border-radius: 4px; overflow: hidden; }
-    .cad-preview--set img { flex: 1; min-height: 0; height: auto; }
-    .cad-preview--set figcaption { padding: 8px 6px; color: #e8f0f5; font: 10px/1.35 var(--mono); text-align: center; }
-    .cad-card-body { padding: 22px 24px 24px; }
-    .cad-card-body h2 { font-size: 20px; margin-bottom: 10px; }
-    .cad-card-body > p:not(.eyebrow) { color: var(--ink-secondary); font-size: 14.5px; }
-    .cad-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
-    .cad-note { color: var(--ink-muted); font-size: 13px; }
-    .cad-footer { padding: 24px 0; border-top: 1px solid var(--border); color: var(--ink-muted); font-size: 13px; }
-    @media (max-width: 760px) {
-      .cad-hero { padding: 56px 0 36px; }
-      .cad-intro { align-items: flex-start; flex-direction: column; }
-      .cad-grid { grid-template-columns: 1fr; }
-      .cad-preview { height: 260px; }
-      .cad-preview--set { height: 230px; gap: 5px; padding: 8px; }
-      .cad-preview--set figcaption { font-size: 9px; }
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CAD Portfolio — Rajan Lamichhane</title>
+<meta name="description" content="CAD portfolio of Rajan Lamichhane, featuring mechanical designs, robotics assemblies, enclosures, and 3D logo models." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+<link rel="apple-touch-icon" href="assets/images/favicon.svg" />
+<script>document.documentElement.classList.add('js');</script>
+<link rel="canonical" href="https://www.rajan-lamichhane.com.np/cad-portfolio.html" />
+<meta name="theme-color" content="#FAFAF8" />
+<meta name="author" content="Rajan Lamichhane" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.rajan-lamichhane.com.np/cad-portfolio.html" />
+<meta property="og:title" content="CAD Portfolio — Rajan Lamichhane" />
+<meta property="og:description" content="CAD portfolio of Rajan Lamichhane, featuring mechanical designs, robotics assemblies, enclosures, and 3D logo models." />
+<meta property="og:image" content="https://www.rajan-lamichhane.com.np/assets/images/optimized/rajan-photo-og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-nav">
-    <div class="nav-inner">
-      <a class="logo" href="index.html#top"><span class="dot"></span>Rajan Lamichhane</a>
-      <nav class="links" aria-label="Main navigation">
-        <a href="index.html#top">Home</a>
-        <a href="index.html#projects">Projects</a>
-        <a href="cad-portfolio.html" aria-current="page">CAD Portfolio</a>
-      </nav>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html#top"><span class="dot"></span>Rajan Lamichhane</a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="links" id="site-links" aria-label="Main navigation">
+      <a href="index.html#top">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#achievements">Achievements</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="cad-portfolio.html" aria-current="page">CAD</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <section class="cad-hero">
+    <div class="wrap">
+      <div class="cad-intro">
+        <div class="cad-intro-copy">
+          <p class="eyebrow">Mechanical design / CAD</p>
+          <h1 class="cad-title">My CAD portfolio</h1>
+          <p class="lede">A dedicated space for my mechanical designs, CAD images, and project files.</p>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/Rajan8" target="_blank" rel="noopener noreferrer">Visit my GitHub profile ↗</a>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <section class="cad-hero">
-      <div class="wrap">
-        <div class="cad-intro">
-          <div class="cad-intro-copy">
-            <p class="eyebrow">Mechanical design / CAD</p>
-            <h1 class="cad-title">My CAD portfolio</h1>
-            <p class="lede">A dedicated space for my mechanical designs, CAD images, and project files.</p>
+  <section class="alt">
+    <div class="wrap">
+      <p class="eyebrow">Design work</p>
+      <h2 class="projects-title">CAD designs &amp; 3D models</h2>
+      <p class="lede lede--spaced">A selection of mechanical parts, assemblies, enclosures, and 3D logo models. Each description focuses on the features visible in the CAD renders.</p>
+
+      <div class="cad-grid">
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-robotic-arm.webp" loading="lazy" decoding="async" alt="CAD rendering of an articulated robotic arm with a round base and linked arm segments">
           </div>
-          <a class="btn btn-primary" href="https://github.com/Rajan8" target="_blank" rel="noopener noreferrer">Visit my GitHub profile ↗</a>
-        </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Major project / in progress</p>
+            <h2>Industrial robotic arm</h2>
+            <p>This major project is an industrial robotic arm currently in progress. I am designing the arm around cycloidal actuators driven by NEMA 17 stepper motors, with a feedback mechanism to monitor motion and support controlled positioning. The CAD work covers the base, articulated links, joints, and actuator housings as I develop the complete mechanical assembly.</p>
+            <div class="tag-row"><span class="tag">robotics</span><span class="tag">cycloidal actuators</span><span class="tag">NEMA 17</span><span class="tag">feedback control</span></div>
+          <a class="card-link" href="project-robotic-arm.html">Read the full case study →</a>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-gt2-pulley.webp" loading="lazy" decoding="async" alt="CAD rendering of a GT2 timing belt pulley with toothed rim, center bore, and mounting holes">
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Power transmission / pulley</p>
+            <h2>GT2 timing belt pulley</h2>
+            <p>The pulley model combines a central bore with a ring of evenly spaced belt teeth around its circumference. Raised side flanges help retain a belt on the pulley, and the face includes four smaller mounting holes arranged around the center. The image shows the belt-contact profile and the main shaft-mounting features in one view.</p>
+            <div class="tag-row"><span class="tag">GT2 profile</span><span class="tag">belt drive</span><span class="tag">shaft interface</span></div>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview cad-preview--set">
+            <figure>
+              <img src="assets/images/optimized/cad-cycloidal-assembly.webp" loading="lazy" decoding="async" alt="Exterior CAD view of the cycloidal reducer housing and separate disc components">
+              <figcaption>Assembly view</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/optimized/cad-cycloidal-section.webp" loading="lazy" decoding="async" alt="Sectional CAD view showing internal layers of the cycloidal reducer">
+              <figcaption>Section view</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/optimized/cad-cycloidal-10to1.webp" loading="lazy" decoding="async" alt="Top view CAD rendering of a cycloidal reducer marked as a 10 to 1 design">
+              <figcaption>10:1 version</figcaption>
+            </figure>
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Mechanical transmission / reducer</p>
+            <h2>Cycloidal reducer</h2>
+            <p>This reducer design is shown in three complementary views: the outer housing with separate lobed components, a cutaway that reveals the layered internal arrangement, and a compact 10:1 version with its fasteners and output features visible. The views highlight the relationship between the shaped cycloidal disc, its surrounding housing, and the central shaft interface, while the section makes the internal stack-up easier to inspect.</p>
+            <div class="tag-row"><span class="tag">cycloidal mechanism</span><span class="tag">10:1 version</span><span class="tag">sectional CAD</span></div>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-evm-case.webp" loading="lazy" decoding="async" alt="CAD rendering of an electronic voting machine enclosure with labeled top face and several openings">
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Product enclosure / EVM</p>
+            <h2>Electronic voting machine case</h2>
+            <p>The enclosure is a low-profile rectangular case with rounded corners and a separate top cover. Its upper face is laid out with several distinct openings, including a large recessed rectangular area, smaller slots, and a circular feature, while perimeter holes appear to provide cover-fixing points. The "EVM" marking and top-face layout make the intended control enclosure clear in the render.</p>
+            <div class="tag-row"><span class="tag">enclosure design</span><span class="tag">interface layout</span><span class="tag">case &amp; cover</span></div>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-helmet-holder.webp" loading="lazy" decoding="async" alt="CAD rendering of a curved electronics holder designed to attach to the back of a worker safety helmet">
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Safety helmet project / electronics housing</p>
+            <h2>Helmet electronics holder</h2>
+            <p>This custom-designed module attaches to the back of a worker's safety helmet and securely houses the electronics for the smart helmet project. Its curved outer profile is shaped to sit against the helmet, while the enclosed body protects the components and the mounting features keep the holder in place. The design is intended to make the electronics a compact, integrated part of the helmet rather than a loose external assembly.</p>
+            <div class="tag-row"><span class="tag">smart helmet</span><span class="tag">electronics housing</span><span class="tag">helmet attachment</span></div>
+          <a class="card-link" href="project-smart-helmet.html">Read the full case study →</a>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-wall-shelf.webp" loading="lazy" decoding="async" alt="CAD rendering of a triangular wall shelf support bracket with mounting holes">
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Personal project / made for my study room</p>
+            <h2>Custom wall shelf support</h2>
+            <p>I designed this custom wall shelf for a shelf in my study room. It is intended to hold pencils, a clock, and other small everyday items, with the bracket shaped to support the shelf while keeping the design compact and practical for the space.</p>
+            <div class="tag-row"><span class="tag">custom design</span><span class="tag">study room</span><span class="tag">wall-mounted</span></div>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-fcb-crest.webp" loading="lazy" decoding="async" alt="CAD model of a raised FC Barcelona crest with internal lettering and geometric regions">
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Hobby project / image-to-3D workflow</p>
+            <h2>FC Barcelona crest</h2>
+            <p>This hobby project taught me how to convert an image into an SVG and then turn that SVG into a 3D model.</p>
+            <div class="tag-row"><span class="tag">image to SVG</span><span class="tag">SVG to 3D</span><span class="tag">hobby project</span></div>
+          </div>
+        </article>
+
+        <article class="cad-card">
+          <div class="cad-preview">
+            <img src="assets/images/optimized/cad-arsenal-crest.webp" loading="lazy" decoding="async" alt="CAD model of a raised Arsenal crest with shield border, wordmark, and cannon motif">
+          </div>
+          <div class="cad-card-body">
+            <p class="eyebrow">Hobby project / image-to-3D workflow</p>
+            <h2>Arsenal crest</h2>
+            <p>This hobby project taught me how to convert an image into an SVG and then turn that SVG into a 3D model.</p>
+            <div class="tag-row"><span class="tag">image to SVG</span><span class="tag">SVG to 3D</span><span class="tag">hobby project</span></div>
+          </div>
+        </article>
       </div>
-    </section>
 
-    <section class="alt">
-      <div class="wrap">
-        <p class="eyebrow">Design work</p>
-        <h2 class="projects-title">CAD designs &amp; 3D models</h2>
-        <p class="lede lede--spaced">A selection of mechanical parts, assemblies, enclosures, and 3D logo models. Each description focuses on the features visible in the CAD renders.</p>
-
-        <div class="cad-grid">
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/Robotic%20Arm.png" alt="CAD rendering of an articulated robotic arm with a round base and linked arm segments">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Major project / in progress</p>
-              <h2>Industrial robotic arm</h2>
-              <p>This major project is an industrial robotic arm currently in progress. I am designing the arm around cycloidal actuators driven by NEMA 17 stepper motors, with a feedback mechanism to monitor motion and support controlled positioning. The CAD work covers the base, articulated links, joints, and actuator housings as I develop the complete mechanical assembly.</p>
-              <div class="tag-row"><span class="tag">robotics</span><span class="tag">cycloidal actuators</span><span class="tag">NEMA 17</span><span class="tag">feedback control</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/GT2%20Timing%20belt%20pulley.png" alt="CAD rendering of a GT2 timing belt pulley with toothed rim, center bore, and mounting holes">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Power transmission / pulley</p>
-              <h2>GT2 timing belt pulley</h2>
-              <p>The pulley model combines a central bore with a ring of evenly spaced belt teeth around its circumference. Raised side flanges help retain a belt on the pulley, and the face includes four smaller mounting holes arranged around the center. The image shows the belt-contact profile and the main shaft-mounting features in one view.</p>
-              <div class="tag-row"><span class="tag">GT2 profile</span><span class="tag">belt drive</span><span class="tag">shaft interface</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview cad-preview--set">
-              <figure>
-                <img src="assets/images/CAD_designs/Cycloidal%20reducer.png" alt="Exterior CAD view of the cycloidal reducer housing and separate disc components">
-                <figcaption>Assembly view</figcaption>
-              </figure>
-              <figure>
-                <img src="assets/images/CAD_designs/Cycloidal%20reducer%20sectional%20view.png" alt="Sectional CAD view showing internal layers of the cycloidal reducer">
-                <figcaption>Section view</figcaption>
-              </figure>
-              <figure>
-                <img src="assets/images/CAD_designs/Cycloidal%20Reducer%2010to1.png" alt="Top view CAD rendering of a cycloidal reducer marked as a 10 to 1 design">
-                <figcaption>10:1 version</figcaption>
-              </figure>
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Mechanical transmission / reducer</p>
-              <h2>Cycloidal reducer</h2>
-              <p>This reducer design is shown in three complementary views: the outer housing with separate lobed components, a cutaway that reveals the layered internal arrangement, and a compact 10:1 version with its fasteners and output features visible. The views highlight the relationship between the shaped cycloidal disc, its surrounding housing, and the central shaft interface, while the section makes the internal stack-up easier to inspect.</p>
-              <div class="tag-row"><span class="tag">cycloidal mechanism</span><span class="tag">10:1 version</span><span class="tag">sectional CAD</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/Electronic%20Voting%20Machine%20Case.png" alt="CAD rendering of an electronic voting machine enclosure with labeled top face and several openings">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Product enclosure / EVM</p>
-              <h2>Electronic voting machine case</h2>
-              <p>The enclosure is a low-profile rectangular case with rounded corners and a separate top cover. Its upper face is laid out with several distinct openings, including a large recessed rectangular area, smaller slots, and a circular feature, while perimeter holes appear to provide cover-fixing points. The "EVM" marking and top-face layout make the intended control enclosure clear in the render.</p>
-              <div class="tag-row"><span class="tag">enclosure design</span><span class="tag">interface layout</span><span class="tag">case &amp; cover</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/Safety%20Helmet%20Case.png" alt="CAD rendering of a curved electronics holder designed to attach to the back of a worker safety helmet">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Safety helmet project / electronics housing</p>
-              <h2>Helmet electronics holder</h2>
-              <p>This custom-designed module attaches to the back of a worker's safety helmet and securely houses the electronics for the smart helmet project. Its curved outer profile is shaped to sit against the helmet, while the enclosed body protects the components and the mounting features keep the holder in place. The design is intended to make the electronics a compact, integrated part of the helmet rather than a loose external assembly.</p>
-              <div class="tag-row"><span class="tag">smart helmet</span><span class="tag">electronics housing</span><span class="tag">helmet attachment</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/Wall%20Shelf.png" alt="CAD rendering of a triangular wall shelf support bracket with mounting holes">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Personal project / made for my study room</p>
-              <h2>Custom wall shelf support</h2>
-              <p>I designed this custom wall shelf for a shelf in my study room. It is intended to hold pencils, a clock, and other small everyday items, with the bracket shaped to support the shelf while keeping the design compact and practical for the space.</p>
-              <div class="tag-row"><span class="tag">custom design</span><span class="tag">study room</span><span class="tag">wall-mounted</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/FCB%20Logo.png" alt="CAD model of a raised FC Barcelona crest with internal lettering and geometric regions">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Hobby project / image-to-3D workflow</p>
-              <h2>FC Barcelona crest</h2>
-              <p>This hobby project taught me how to convert an image into an SVG and then turn that SVG into a 3D model.</p>
-              <div class="tag-row"><span class="tag">image to SVG</span><span class="tag">SVG to 3D</span><span class="tag">hobby project</span></div>
-            </div>
-          </article>
-
-          <article class="cad-card">
-            <div class="cad-preview">
-              <img src="assets/images/CAD_designs/Arsenal%20Logo.png" alt="CAD model of a raised Arsenal crest with shield border, wordmark, and cannon motif">
-            </div>
-            <div class="cad-card-body">
-              <p class="eyebrow">Hobby project / image-to-3D workflow</p>
-              <h2>Arsenal crest</h2>
-              <p>This hobby project taught me how to convert an image into an SVG and then turn that SVG into a 3D model.</p>
-              <div class="tag-row"><span class="tag">image to SVG</span><span class="tag">SVG to 3D</span><span class="tag">hobby project</span></div>
-            </div>
-          </article>
-        </div>
-
-        <div class="cad-actions">
-          <a class="btn" href="index.html#projects">Back to projects</a>
-          <span class="cad-note">Project descriptions focus on the geometry visible in each render.</span>
-        </div>
+      <div class="cad-actions">
+        <a class="btn" href="index.html#projects">Back to projects</a>
+        <span class="cad-note">Project descriptions focus on the geometry visible in each render.</span>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+</main>
 
-  <footer class="cad-footer">
-    <div class="wrap">© 2026 Rajan Lamichhane</div>
-  </footer>
+<footer>
+  <div class="wrap">
+    <!-- decorative gear -->
+    <svg class="gear gear-2" viewBox="0 0 100 100" aria-hidden="true">
+      <g>
+        <g fill="var(--accent-bright)">
+          <g transform="rotate(0 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(60 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(120 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(180 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(240 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+          <g transform="rotate(300 50 50)"><rect x="47" y="4" width="6" height="10" rx="2"/></g>
+        </g>
+        <circle cx="50" cy="50" r="22" fill="var(--panel)"/>
+        <circle cx="50" cy="50" r="10" fill="var(--accent)"/>
+      </g>
+    </svg>
+
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="logo" href="index.html#top"><span class="dot"></span>Rajan Lamichhane</a>
+        <p class="footer-tagline">Robotics &amp; mechatronics engineer, building hardware and teaching it forward from Pokhara, Nepal.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Site</h4>
+        <a href="index.html#top">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#achievements">Achievements</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="cad-portfolio.html">CAD portfolio</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact</h4>
+        <a href="mailto:rajanlami8@gmail.com">rajanlami8@gmail.com</a>
+        <a href="tel:+9779814111921">+977 981-411-1921</a>
+        <a href="https://linkedin.com/in/rajan0/" target="_blank" rel="noopener">linkedin.com/in/rajan0</a>
+        <a href="https://github.com/Rajan8" target="_blank" rel="noopener">github.com/Rajan8</a>
+        <span class="footer-static">Pokhara, Nepal</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Rajan Lamichhane</span>
+      <span>Built with Fusion 360 energy, not much sleep.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="main.js" defer></script>
+
 </body>
 </html>
