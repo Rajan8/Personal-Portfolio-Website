@@ -760,3 +760,173 @@ nav.links a[aria-current="page"] { color: var(--ink); border-bottom-color: var(-
 .proj-gallery--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .proj-gallery--three img { height: 200px; }
 @media (max-width: 760px) { .proj-gallery--three { grid-template-columns: 1fr; } .proj-gallery--three img { height: 220px; } }
+
+/* ============================================================
+   Clean-up pass: timeline, project cards, engineering background
+   ============================================================ */
+
+/* ---- engineering background: blueprint grid on alt sections ---- */
+section.alt { overflow: hidden; }
+section.alt::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(30, 136, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 136, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(30, 136, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 136, 255, 0.035) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.35) 60%, transparent 100%);
+          mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.35) 60%, transparent 100%);
+}
+section.alt > .wrap { position: relative; z-index: 1; }
+
+/* drawing-sheet crop marks on section headings */
+.section-head { position: relative; }
+
+/* ---- hero gear train (engineering sketch) ---- */
+.gear-train {
+  position: absolute; top: 34px; right: 3%; width: 300px; height: auto;
+  pointer-events: none; z-index: 0; overflow: visible;
+}
+.gt-gear path { fill: rgba(30, 136, 255, 0.06); stroke: rgba(30, 136, 255, 0.45); stroke-width: 1.2; }
+.gt-center { stroke: rgba(30, 136, 255, 0.35); stroke-width: 0.8; stroke-dasharray: 10 3 2 3; }
+.gt-pitch { fill: none; stroke: rgba(30, 136, 255, 0.3); stroke-width: 0.8; stroke-dasharray: 4 4; }
+.gt-label { font: 500 10px var(--mono); letter-spacing: .08em; fill: rgba(7, 55, 99, 0.55); }
+.gt-gear { transform-box: fill-box; transform-origin: 50% 50%; }
+.gt-b { transform: rotate(9deg); }
+@media (prefers-reduced-motion: no-preference) {
+  .gt-a { animation: gt-spin-a 40s linear infinite; }
+  .gt-b { animation: gt-spin-b 25s linear infinite; }   /* 16:10 ratio, opposite direction */
+}
+@keyframes gt-spin-a { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes gt-spin-b { from { transform: rotate(9deg); } to { transform: rotate(-351deg); } }
+@media (max-width: 1100px) { .gear-train { width: 220px; top: 20px; right: 1%; opacity: .7; } }
+@media (max-width: 760px) { .gear-train { width: 150px; top: auto; bottom: 18px; right: 12px; opacity: .55; } }
+
+/* ---- timeline: two columns, rail with dots ---- */
+.tl-grid { display: grid; grid-template-columns: 1fr 1.75fr; gap: 28px; align-items: start; }
+.tl-col {
+  background: var(--panel); border: 1px solid var(--border-strong); border-radius: 8px; padding: 26px 28px 28px;
+}
+.tl-col-title {
+  font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink);
+  margin-bottom: 22px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.rail { list-style: none; margin: 0; padding: 0; }
+.rail-item { position: relative; margin-left: 6px; padding: 0 0 26px 26px; border-left: 1px solid var(--border-strong); }
+.rail-item:last-child { border-left-color: transparent; padding-bottom: 0; }
+.rail-item::before {
+  content: ""; position: absolute; left: -7px; top: 3px; width: 13px; height: 13px; border-radius: 50%;
+  background: var(--panel); border: 2px solid var(--accent); box-sizing: border-box;
+}
+.rail-item.is-current::before { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-tint); }
+.rail-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin-bottom: 6px; line-height: 1.3; }
+.rail-date { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.kind {
+  font-size: 10.5px; font-weight: 600; letter-spacing: .03em; padding: 2px 9px; border-radius: 999px;
+  background: var(--accent-tint); color: var(--accent-ink);
+}
+.rail-item h4 { font-size: 15.5px; margin-bottom: 5px; }
+.rail-item p { color: var(--ink-secondary); font-size: 14px; max-width: 62ch; }
+.rail-item .rail-org { color: var(--ink-muted); }
+
+/* ---- project cards: flush ribbon, consistent media ---- */
+.spec-media { height: auto; aspect-ratio: 16 / 9; }
+.spec-media img { box-shadow: none; }
+.spec-media--logo { background: #fff; border-bottom: 1px solid var(--border); }
+.spec-media--logo img { object-fit: contain; padding: 22px; }
+.spec-content { padding: 0 24px 24px; gap: 0; flex: 1; }
+.spec-content > .spec-head {
+  margin: 0 -24px 18px; width: auto; left: 0; border-radius: 0; padding: 11px 24px;
+  border-top: 1px solid var(--border);
+}
+.spec-content .spec-body { padding-top: 0; gap: 12px; }
+.spec-body h3 { font-size: 18px; }
+.spec-card .card-link { margin-top: 2px; }
+.projects-title { max-width: 26ch; }
+
+/* selected builds: three across, no orphan */
+.card-grid--3 { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card-grid--3 .spec-body .desc { font-size: 14px; }
+
+/* skills: four across, no orphan */
+.skills-grid { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: 960px) {
+  .card-grid--3 { grid-template-columns: 1fr; }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .tl-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .spec-media { height: auto; }
+  .spec-content { padding: 0 18px 20px; }
+  .spec-content > .spec-head { margin: 0 -18px 16px; padding: 10px 18px; left: 0; width: auto; }
+  .skills-grid { grid-template-columns: 1fr; }
+  .tl-col { padding: 22px 18px 24px; }
+}
+@media (max-width: 380px) { .spec-media { height: auto; } }
+
+/* gear train sits in the empty space under the portrait */
+.gear-train { top: auto; bottom: 36px; right: 4%; width: 270px; }
+@media (max-width: 1100px) { .gear-train { width: 210px; bottom: 28px; right: 2%; } }
+@media (max-width: 760px) { .gear-train { width: 140px; bottom: 16px; right: 10px; } }
+
+/* keep the short education card in view beside the longer list */
+@media (min-width: 961px) { .tl-col:first-child { position: sticky; top: 96px; } }
+.card-grid--3 .spec-head { white-space: nowrap; }
+
+/* ---- robotic arm sketch behind the Projects heading ---- */
+.arm-sketch {
+  position: absolute; top: 56px; right: max(32px, calc((100% - var(--max)) / 2 + 32px));
+  width: 430px; height: auto; z-index: 0; pointer-events: none; opacity: .9;
+}
+.arm-sketch .as-part { fill: rgba(30, 136, 255, 0.05); stroke: rgba(30, 136, 255, 0.5); stroke-width: 1.4; }
+.arm-sketch .as-edge { stroke: rgba(30, 136, 255, 0.5); stroke-width: 1.4; fill: none; }
+.arm-sketch .as-link-o { stroke: rgba(30, 136, 255, 0.5); stroke-linecap: round; }
+.arm-sketch .as-link-i { stroke: #F3F8FC; stroke-linecap: round; }
+.arm-sketch .as-joints circle { fill: #F3F8FC; stroke: rgba(30, 136, 255, 0.55); stroke-width: 1.4; }
+.arm-sketch .as-center { stroke: rgba(30, 136, 255, 0.35); stroke-width: 0.9; stroke-dasharray: 12 3 2 3; fill: none; }
+.arm-sketch .as-reach { fill: none; stroke: rgba(30, 136, 255, 0.35); stroke-width: 1; stroke-dasharray: 5 5; }
+.arm-sketch .as-dim line { stroke: rgba(7, 55, 99, 0.45); stroke-width: 1; }
+.arm-sketch .as-ext { stroke: rgba(7, 55, 99, 0.3); stroke-width: 0.8; fill: none; }
+.arm-sketch .as-arrow { fill: rgba(7, 55, 99, 0.5); }
+.arm-sketch .as-hatch { stroke: rgba(30, 136, 255, 0.3); stroke-width: 1; }
+.arm-sketch .as-num { font: 600 13px var(--mono); fill: rgba(7, 55, 99, 0.6); text-anchor: middle; }
+.arm-sketch .as-label { font: 500 10.5px var(--mono); letter-spacing: .1em; fill: rgba(7, 55, 99, 0.55); }
+.arm-sketch .as-small { font: 500 8.5px var(--mono); letter-spacing: .1em; fill: rgba(122, 135, 144, 0.9); }
+.arm-sketch .as-title rect, .arm-sketch .as-title line { fill: rgba(255,255,255,.6); stroke: rgba(30, 136, 255, 0.45); stroke-width: 1; }
+.arm-sketch .as-title line { fill: none; }
+
+/* slow "drawing" reveal of the reach arc */
+@media (prefers-reduced-motion: no-preference) {
+  .arm-sketch .as-reach { animation: as-dash 30s linear infinite; }
+}
+@keyframes as-dash { to { stroke-dashoffset: -200; } }
+
+@media (max-width: 1100px) { .arm-sketch { width: 340px; top: 48px; opacity: .7; } }
+@media (max-width: 860px) { .arm-sketch { display: none; } }
+@media (min-width: 861px) {
+  #projects .projects-title { max-width: 620px; }
+  #projects .lede { max-width: 560px; }
+}
+
+/* ---- hero spacing: less gap under the nav, photo fills its column ---- */
+.hero { padding: 60px 0 64px; }
+.hero::before { inset: 14px 24px 12px; }
+.hero::after { inset: 8px 14px 6px; }
+.hero-grid { grid-template-columns: 1.25fr 1fr; align-items: center; }
+.hero-grid > .photo-frame { justify-self: end; width: min(400px, 100%); margin: 0; }
+@media (max-width: 960px) {
+  .hero-grid > .photo-frame { width: min(320px, 100%); }
+}
+@media (max-width: 760px) {
+  .hero { padding: 40px 0 44px; }
+  .hero-grid > .photo-frame { justify-self: start; width: min(200px, 60%); }
+}
+/* gear pair peeks out from behind the bottom-left of the portrait */
+.gear-train {
+  top: auto; bottom: 46px; width: 210px; opacity: 1;
+  right: calc(max(32px, (100% - var(--max)) / 2 + 32px) + 300px);
+}
+@media (max-width: 960px) and (min-width: 761px) { .gear-train { display: none; } }
+@media (max-width: 760px) { .gear-train { width: 140px; bottom: 16px; right: 10px; opacity: .55; } }

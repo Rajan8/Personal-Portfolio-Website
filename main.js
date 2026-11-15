@@ -136,7 +136,7 @@
   if (!('IntersectionObserver' in window)) return;
 
   const targets = document.querySelectorAll(
-    '.section-head, .spec-card, .tl-item, .achieve-item, .skill-block, .readout, .stat-strip, .cad-callout, .contact-list, .contact-form, .cad-card, .proj-step, .proj-cover, .proj-pager'
+    '.section-head, .spec-card, .tl-col, .achieve-item, .skill-block, .readout, .stat-strip, .cad-callout, .contact-list, .contact-form, .cad-card, .proj-step, .proj-cover, .proj-pager'
   );
   targets.forEach(function (el) { el.classList.add('reveal'); });
   const revealIO = new IntersectionObserver(function (entries) {
@@ -197,7 +197,7 @@
 (function () {
   const el = document.getElementById('typewriter');
   if (!el) return;
-  const words = ['Robotics', 'Mechatronics', 'Machine Learning', 'Arduino', 'Python', 'Fusion 360', 'Electronics', 'C'];
+  const words = ['Robotics', 'Mechatronics', 'Machine Learning', 'Arduino', 'Python', 'Fusion 360', 'Electronics'];
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduceMotion) { el.textContent = words[0]; return; }
 

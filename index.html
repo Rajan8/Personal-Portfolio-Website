@@ -62,32 +62,29 @@
 <main id="main">
 <div id="top"></div>
 <section class="hero">
-  <!-- decorative gear -->
-  <svg class="gear gear-1" viewBox="0 0 100 100" aria-hidden="true">
-    <g>
-      <!-- teeth (8) -->
-      <g fill="var(--accent-bright)">
-        <g transform="rotate(0 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(45 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(90 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(135 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(180 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(225 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(270 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-        <g transform="rotate(315 50 50)"><rect x="47" y="4" width="6" height="14" rx="2"/></g>
-      </g>
-      <!-- body -->
-      <circle cx="50" cy="50" r="28" fill="var(--panel)"/>
-      <circle cx="50" cy="50" r="12" fill="var(--accent)"/>
+  <!-- decorative meshing gear pair, drawn like an engineering sketch (z=16 and z=10, module 8) -->
+  <svg class="gear-train" viewBox="0 0 300 250" aria-hidden="true" focusable="false">
+    <g class="gt-lines">
+      <line x1="80" y1="100" x2="295" y2="100" class="gt-center"/>
+      <line x1="190" y1="10" x2="190" y2="215" class="gt-center"/>
+      <line x1="40" y1="173.54" x2="190" y2="173.54" class="gt-center"/>
+      <line x1="116.46" y1="105" x2="116.46" y2="245" class="gt-center"/>
+      <line x1="190" y1="100" x2="116.46" y2="173.54" class="gt-center"/>
+      <circle cx="190" cy="100" r="64" class="gt-pitch"/>
+      <circle cx="116.46" cy="173.54" r="40" class="gt-pitch"/>
     </g>
+    <g transform="translate(190 100)"><g class="gt-gear gt-a"><path fill-rule="evenodd" d="M 52.96 -10.53 A 54 54 0 0 1 53.7 -5.71 L 71.92 -3.39 A 72 72 0 0 1 71.92 3.39 L 53.7 5.71 A 54 54 0 0 1 52.96 10.53 A 54 54 0 0 1 51.8 15.27 L 67.74 24.39 A 72 72 0 0 1 65.15 30.66 L 47.42 25.83 A 54 54 0 0 1 44.9 30 A 54 54 0 0 1 42.01 33.93 L 53.25 48.46 A 72 72 0 0 1 48.46 53.25 L 33.93 42.01 A 54 54 0 0 1 30 44.9 A 54 54 0 0 1 25.83 47.42 L 30.66 65.15 A 72 72 0 0 1 24.39 67.74 L 15.27 51.8 A 54 54 0 0 1 10.53 52.96 A 54 54 0 0 1 5.71 53.7 L 3.39 71.92 A 72 72 0 0 1 -3.39 71.92 L -5.71 53.7 A 54 54 0 0 1 -10.53 52.96 A 54 54 0 0 1 -15.27 51.8 L -24.39 67.74 A 72 72 0 0 1 -30.66 65.15 L -25.83 47.42 A 54 54 0 0 1 -30 44.9 A 54 54 0 0 1 -33.93 42.01 L -48.46 53.25 A 72 72 0 0 1 -53.25 48.46 L -42.01 33.93 A 54 54 0 0 1 -44.9 30 A 54 54 0 0 1 -47.42 25.83 L -65.15 30.66 A 72 72 0 0 1 -67.74 24.39 L -51.8 15.27 A 54 54 0 0 1 -52.96 10.53 A 54 54 0 0 1 -53.7 5.71 L -71.92 3.39 A 72 72 0 0 1 -71.92 -3.39 L -53.7 -5.71 A 54 54 0 0 1 -52.96 -10.53 A 54 54 0 0 1 -51.8 -15.27 L -67.74 -24.39 A 72 72 0 0 1 -65.15 -30.66 L -47.42 -25.83 A 54 54 0 0 1 -44.9 -30 A 54 54 0 0 1 -42.01 -33.93 L -53.25 -48.46 A 72 72 0 0 1 -48.46 -53.25 L -33.93 -42.01 A 54 54 0 0 1 -30 -44.9 A 54 54 0 0 1 -25.83 -47.42 L -30.66 -65.15 A 72 72 0 0 1 -24.39 -67.74 L -15.27 -51.8 A 54 54 0 0 1 -10.53 -52.96 A 54 54 0 0 1 -5.71 -53.7 L -3.39 -71.92 A 72 72 0 0 1 3.39 -71.92 L 5.71 -53.7 A 54 54 0 0 1 10.53 -52.96 A 54 54 0 0 1 15.27 -51.8 L 24.39 -67.74 A 72 72 0 0 1 30.66 -65.15 L 25.83 -47.42 A 54 54 0 0 1 30 -44.9 A 54 54 0 0 1 33.93 -42.01 L 48.46 -53.25 A 72 72 0 0 1 53.25 -48.46 L 42.01 -33.93 A 54 54 0 0 1 44.9 -30 A 54 54 0 0 1 47.42 -25.83 L 65.15 -30.66 A 72 72 0 0 1 67.74 -24.39 L 51.8 -15.27 A 54 54 0 0 1 52.96 -10.53 Z M 14 0 A 14 14 0 1 0 -14 0 A 14 14 0 1 0 14 0 Z"/></g></g>
+    <g transform="translate(116.46 173.54)"><g class="gt-gear gt-b"><path fill-rule="evenodd" d="M 28.53 -9.27 A 30 30 0 0 1 29.57 -5.07 L 47.86 -3.62 A 48 48 0 0 1 47.86 3.62 L 29.57 5.07 A 30 30 0 0 1 28.53 9.27 A 30 30 0 0 1 26.9 13.28 L 40.85 25.21 A 48 48 0 0 1 36.6 31.06 L 20.94 21.48 A 30 30 0 0 1 17.63 24.27 A 30 30 0 0 1 13.95 26.56 L 18.23 44.4 A 48 48 0 0 1 11.35 46.64 L 4.32 29.69 A 30 30 0 0 1 0 30 A 30 30 0 0 1 -4.32 29.69 L -11.35 46.64 A 48 48 0 0 1 -18.23 44.4 L -13.95 26.56 A 30 30 0 0 1 -17.63 24.27 A 30 30 0 0 1 -20.94 21.48 L -36.6 31.06 A 48 48 0 0 1 -40.85 25.21 L -26.9 13.28 A 30 30 0 0 1 -28.53 9.27 A 30 30 0 0 1 -29.57 5.07 L -47.86 3.62 A 48 48 0 0 1 -47.86 -3.62 L -29.57 -5.07 A 30 30 0 0 1 -28.53 -9.27 A 30 30 0 0 1 -26.9 -13.28 L -40.85 -25.21 A 48 48 0 0 1 -36.6 -31.06 L -20.94 -21.48 A 30 30 0 0 1 -17.63 -24.27 A 30 30 0 0 1 -13.95 -26.56 L -18.23 -44.4 A 48 48 0 0 1 -11.35 -46.64 L -4.32 -29.69 A 30 30 0 0 1 0 -30 A 30 30 0 0 1 4.32 -29.69 L 11.35 -46.64 A 48 48 0 0 1 18.23 -44.4 L 13.95 -26.56 A 30 30 0 0 1 17.63 -24.27 A 30 30 0 0 1 20.94 -21.48 L 36.6 -31.06 A 48 48 0 0 1 40.85 -25.21 L 26.9 -13.28 A 30 30 0 0 1 28.53 -9.27 Z M 10 0 A 10 10 0 1 0 -10 0 A 10 10 0 1 0 10 0 Z"/></g></g>
+    <text x="232" y="34" class="gt-label">z = 16</text>
+    <text x="36" y="232" class="gt-label">z = 10</text>
   </svg>
   <div class="wrap hero-grid">
     <div>
-      <a class="status-pill" href="#contact"><span class="pulse" aria-hidden="true"></span>Open to internships &amp; collaborations</a>
-      <p class="eyebrow">Robotics | Mechatronics — Pokhara, Nepal</p>
+      <a class="status-pill" href="#contact"><span class="pulse" aria-hidden="true"></span>Open to internships · 2027</a>
+      <p class="eyebrow">Robotics · Mechatronics · Pokhara, Nepal</p>
       <h1>I build machines, <br>then teach kids to <br>build their own<span class="amp">.</span></h1>
-      <p class="typewriter-line"><span class="typewriter-prefix">Working with —</span> <span id="typewriter" class="typewriter-word"></span><span class="typewriter-cursor">|</span></p>
-      <p class="lede">Mechanical engineering student focused on robotics and mechatronics — designing hardware, wiring the electronics, and writing the code that makes it move. Co-founder of a robotics program that puts the same tools in the hands of school students.</p>
+      <p class="typewriter-line"><span class="typewriter-prefix">Currently using —</span> <span id="typewriter" class="typewriter-word"></span><span class="typewriter-cursor">|</span></p>
+      <p class="lede">Final-year mechanical engineering student. I design the hardware, wire the electronics and write the code that makes robots move, and I co-founded <strong>Dhruva&nbsp;Academy</strong> to teach school students to do the same.</p>
       <div class="btn-row btn-row--spaced">
         <a class="btn btn-primary" href="#projects">View projects</a>
         <a class="btn" href="assets/Rajan_Lamichhane_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
@@ -122,12 +119,12 @@
 <section class="alt">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Selected builds</p>
+      <p class="eyebrow">Highlights</p>
       <h2>A few things I've designed, wired, and shipped.</h2>
     </div>
-    <div class="card-grid">
+    <div class="card-grid card-grid--3">
       <div class="spec-card">
-        <div class="spec-head"><span>helmet / iot + ml</span><span class="status">competed — Techfest IIT-B</span></div>
+        <div class="spec-head"><span>helmet / iot + ml</span><span class="status">Techfest IIT-B</span></div>
         <div class="spec-body">
           <h3>Smart safety helmet</h3>
           <p class="desc">Tracks a worker's health and location in real time and uses machine learning to predict and flag abnormalities or accidents before they escalate.</p>
@@ -138,7 +135,7 @@
       <div class="spec-card">
         <div class="spec-head"><span>robotic arm / mechanical</span><span class="status">in progress</span></div>
         <div class="spec-body">
-          <h3>5 DOF robotic arm</h3>
+          <h3>5-DOF robotic arm</h3>
           <p class="desc">Final year project — base, links and outer structure designed in Fusion 360, with cycloidal and planetary gear reduction and a machined aluminum body.</p>
           <div class="tag-row"><span class="tag">Fusion 360</span><span class="tag">gearing</span><span class="tag">CAD</span></div>
           <a class="card-link" href="project-robotic-arm.html">Read the case study →</a>
@@ -150,6 +147,7 @@
           <h3>Dhruva Academy</h3>
           <p class="desc">Co-founded a robotics program teaching grades 7–9 through hands-on, project-based sessions — the work I care about most.</p>
           <div class="tag-row"><span class="tag">curriculum</span><span class="tag">mentoring</span><span class="tag">STEM</span></div>
+          <a class="card-link" href="#contact">Ask me about it →</a>
         </div>
       </div>
     </div>
@@ -160,7 +158,7 @@
   <div class="wrap about-grid">
     <div>
       <p class="eyebrow">About</p>
-      <h2 class="about-title">Mechanical engineer, robotics builder, occasional teacher.</h2>
+      <h2 class="about-title">Mechanical engineer, robotics builder, educator.</h2>
       <p class="lede lede--spaced">I'm a Bachelor's student in Mechanical Engineering at Pashchimanchal Campus, Pokhara, focused on robotics and mechatronics. I like understanding how systems work from the ground up — the mechanics, the electronics, and the code that ties them together — and I'm just as interested in passing that understanding on to students who are only starting to ask the same questions.</p>
     </div>
     <div class="readout">
@@ -174,61 +172,58 @@
   </div>
 </section>
 
-<section class="alt">
+<section class="alt" id="timeline">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Timeline</p>
       <h2>Education, work, and volunteering.</h2>
     </div>
-    <div class="timeline">
-      <div class="tl-item">
-        <div class="tl-date">2023 — present</div>
-        <div class="tl-body">
-          <h4>B.E. Mechanical Engineering</h4>
-          <p>Pashchimanchal Campus, Pokhara-16, Lamachaur.</p>
-        </div>
+    <div class="tl-grid">
+      <div class="tl-col">
+        <h3 class="tl-col-title">Education</h3>
+        <ol class="rail">
+          <li class="rail-item is-current">
+            <div class="rail-meta"><span class="rail-date">2023 — present</span><span class="kind">Degree</span></div>
+            <h4>B.E. Mechanical Engineering</h4>
+            <p class="rail-org">Pashchimanchal Campus, Pokhara</p>
+          </li>
+          <li class="rail-item">
+            <div class="rail-meta"><span class="rail-date">2020 — 2022</span><span class="kind">+2</span></div>
+            <h4>NEB Science, XII</h4>
+            <p class="rail-org">Gogan Secondary School, Pokhara</p>
+          </li>
+        </ol>
       </div>
-      <div class="tl-item">
-        <div class="tl-date">2020 — 2022</div>
-        <div class="tl-body">
-          <h4>NEB Science, XII</h4>
-          <p>Gogan Secondary School, Pokhara-32, Gagangauda.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Mar 2024 — Feb 2025</div>
-        <div class="tl-body">
-          <h4>General member, Robotics Club — Pashchimanchal Campus</h4>
-          <p>Taught classes on mechanical design, electronics, microcontrollers and 3D printing. Mentored the team that placed first in an autonomous boat racing competition, gave feedback across projects like micromouse and line-following bots, and helped organize sponsor-backed club events.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Ongoing</div>
-        <div class="tl-body">
-          <h4>Co-founder, Dhruva Academy</h4>
-          <p>Teaching robotics to grades 7–9 through hands-on, project-based sessions — the initiative I'm most invested in.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Jul 2024, 7 days</div>
-        <div class="tl-body">
-          <h4>Robotics mentor — Karyasala &amp; Engineers Without Borders</h4>
-          <p>Guided students at Motherland Secondary School through a full week of robotics and 3D printing, reviewing code and mentoring a group that built a Bluetooth-controlled car on an ESP32.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Feb 2025, 3 days</div>
-        <div class="tl-body">
-          <h4>Robotics instructor — Birethanti Secondary School</h4>
-          <p>Built and taught a short course on electronics, microcontrollers, motors and drivers for grades 10–12, then helped students build a robotic arm, home automation setup, and line-following bot for their school exhibition.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Ongoing</div>
-        <div class="tl-body">
-          <h4>E-waste training — GCRU initiative, UNDP</h4>
-          <p>Trainer for handling and reusing electronic waste as part of the UNDP-backed GCRU initiative.</p>
-        </div>
+
+      <div class="tl-col">
+        <h3 class="tl-col-title">Experience &amp; volunteering</h3>
+        <ol class="rail">
+          <li class="rail-item is-current">
+            <div class="rail-meta"><span class="rail-date">Ongoing</span><span class="kind">Co-founder</span></div>
+            <h4>Dhruva Academy</h4>
+            <p>Teaching robotics to grades 7–9 through hands-on, project-based sessions — the initiative I'm most invested in.</p>
+          </li>
+          <li class="rail-item is-current">
+            <div class="rail-meta"><span class="rail-date">Ongoing</span><span class="kind">Trainer</span></div>
+            <h4>E-waste training — UNDP GCRU initiative</h4>
+            <p>Teaching students to safely handle and reuse e-waste: soldering, circuits and safety with recovered components.</p>
+          </li>
+          <li class="rail-item">
+            <div class="rail-meta"><span class="rail-date">Feb 2025 · 3 days</span><span class="kind">Instructor</span></div>
+            <h4>Robotics instructor — Birethanti Secondary School</h4>
+            <p>Built and taught a short course for grades 10–12, then helped students build a robotic arm, home automation setup and line-following bot for their exhibition.</p>
+          </li>
+          <li class="rail-item">
+            <div class="rail-meta"><span class="rail-date">Mar 2024 — Feb 2025</span><span class="kind">Club</span></div>
+            <h4>General member, Robotics Club — Pashchimanchal Campus</h4>
+            <p>Taught design, electronics, microcontrollers and 3D printing; mentored the team that won the autonomous boat race; helped run sponsor-backed events.</p>
+          </li>
+          <li class="rail-item">
+            <div class="rail-meta"><span class="rail-date">Jul 2024 · 7 days</span><span class="kind">Volunteer</span></div>
+            <h4>Robotics mentor — Karyasala &amp; Engineers Without Borders</h4>
+            <p>A week of robotics and 3D printing at Motherland Secondary School; mentored a group that built a Bluetooth-controlled ESP32 car.</p>
+          </li>
+        </ol>
       </div>
     </div>
   </div>
@@ -242,7 +237,7 @@
     </div>
 
     <div class="stat-strip">
-      <div class="stat"><span class="stat-num" data-count="6">6</span><span class="stat-label">Projects built</span></div>
+      <div class="stat"><span class="stat-num" data-count="6">6</span><span class="stat-label">Projects</span></div>
       <div class="stat"><span class="stat-num" data-count="3">3</span><span class="stat-label">First-place wins</span></div>
       <div class="stat"><span class="stat-num" data-count="2">2</span><span class="stat-label">Techfest selections</span></div>
       <div class="stat"><span class="stat-num" data-count="4">4</span><span class="stat-label">Programs taught</span></div>
@@ -328,9 +323,71 @@
 </section>
 
 <section class="alt" id="projects">
+  <!-- decorative side-view sketch of the robotic arm (link lengths from the real design, in mm) -->
+  <svg class="arm-sketch" viewBox="0 0 600 470" aria-hidden="true" focusable="false">
+    <defs>
+      <marker id="dimArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" class="as-arrow"/></marker>
+      <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" class="as-hatch"/></pattern>
+    </defs>
+
+    <!-- reach envelope -->
+    <path d="M437.06 47.18 A 440 440 0 0 1 540 330" class="as-reach"/>
+    <line x1="100" y1="330" x2="437.06" y2="47.18" class="as-center"/>
+    <text x="452" y="140" class="as-label" transform="rotate(48 452 140)">R440 REACH</text>
+
+    <!-- ground + base -->
+    <rect x="20" y="432" width="180" height="12" fill="url(#hatch)"/>
+    <line x1="20" y1="432" x2="200" y2="432" class="as-edge"/>
+    <rect x="38" y="420" width="124" height="12" rx="2" class="as-part"/>
+    <path d="M62 420 L70 336 H130 L138 420 Z" class="as-part"/>
+
+    <!-- links: outline + fill (stroke trick gives rounded capsules) -->
+    <g class="as-links">
+      <line x1="100" y1="330" x2="200" y2="156.79" class="as-link-o" stroke-width="34"/>
+      <line x1="100" y1="330" x2="200" y2="156.79" class="as-link-i" stroke-width="31"/>
+      <line x1="200" y1="156.79" x2="377.27" y2="188.05" class="as-link-o" stroke-width="28"/>
+      <line x1="200" y1="156.79" x2="377.27" y2="188.05" class="as-link-i" stroke-width="25"/>
+      <line x1="377.27" y1="188.05" x2="407.27" y2="240.01" class="as-link-o" stroke-width="20"/>
+      <line x1="377.27" y1="188.05" x2="407.27" y2="240.01" class="as-link-i" stroke-width="17"/>
+    </g>
+
+    <!-- gripper -->
+    <path d="M400 250 l-6 22 M414 246 l10 20" class="as-edge" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- joints with centre marks -->
+    <g class="as-joints">
+      <circle cx="100" cy="330" r="22"/><circle cx="100" cy="330" r="6"/>
+      <circle cx="200" cy="156.79" r="18"/><circle cx="200" cy="156.79" r="5"/>
+      <circle cx="377.27" cy="188.05" r="14"/><circle cx="377.27" cy="188.05" r="4"/>
+    </g>
+    <path d="M70 330 H130 M100 300 V360 M172 156.79 H228 M200 128.79 V184.79 M355 188.05 H399 M377.27 166 V210" class="as-center"/>
+
+    <!-- dimensions -->
+    <g class="as-dim">
+      <path d="M100 330 L56.7 305 M200 156.79 L156.7 131.79" class="as-ext"/>
+      <line x1="65.36" y1="310" x2="165.36" y2="136.79" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+      <path d="M200 156.79 L207.6 113.5 M377.27 188.05 L384.9 144.7" class="as-ext"/>
+      <line x1="206.95" y1="117.4" x2="384.22" y2="148.66" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+      <path d="M377.27 188.05 L409.3 169.6 M407.27 240.01 L439.3 221.5" class="as-ext"/>
+      <line x1="406.7" y1="171.05" x2="436.7" y2="223.01" marker-start="url(#dimArrow)" marker-end="url(#dimArrow)"/>
+    </g>
+    <text x="104" y="214" class="as-num" transform="rotate(-60 104 214)">200</text>
+    <text x="290" y="126" class="as-num" transform="rotate(10 290 126)">180</text>
+    <text x="434" y="190" class="as-num" transform="rotate(60 434 190)">60</text>
+
+    <!-- title block -->
+    <g class="as-title">
+      <rect x="390" y="400" width="190" height="52"/>
+      <line x1="390" y1="420" x2="580" y2="420"/>
+      <line x1="510" y1="400" x2="510" y2="420"/>
+    </g>
+    <text x="398" y="414" class="as-small">ROBOTIC ARM · SIDE</text>
+    <text x="518" y="414" class="as-small">UNITS: mm</text>
+    <text x="398" y="442" class="as-label">FINAL-YEAR PROJECT</text>
+  </svg>
   <div class="wrap">
     <p class="eyebrow">Projects</p>
-    <h2 class="projects-title">Six builds, from a first-semester win to an ongoing final-year project.</h2>
+    <h2 class="projects-title">From a first-semester win to a final-year robot arm.</h2>
     <p class="lede lede--spaced">Each card below is a real project with a real outcome. Status reflects where things stand today.</p>
 
     <div class="card-grid card-grid--spaced">
@@ -354,13 +411,13 @@
 
       <div class="spec-card">
         <a class="spec-media spec-media--cad" href="project-robotic-arm.html" aria-label="Robotic arm case study">
-          <img src="assets/images/optimized/cad-robotic-arm.webp" loading="lazy" decoding="async" alt="CAD render of the 5 DOF robotic arm">
+          <img src="assets/images/optimized/cad-robotic-arm.webp" loading="lazy" decoding="async" alt="CAD render of the 5-DOF robotic arm">
           <div class="media-overlay"><span class="cta">Read case study</span></div>
         </a>
         <div class="spec-content">
           <div class="spec-head"><span>robotic arm / mechanical</span><span class="status">in progress — final year</span></div>
           <div class="spec-body">
-            <h3>5 DOF robotic arm</h3>
+            <h3>5-DOF robotic arm</h3>
             <p class="desc">Designing the base, links and outer structure in Fusion 360, with cycloidal and planetary gears chosen for the reduction stage and an aluminum-profile body with 3D-printed parts.</p>
             <div class="tag-row"><span class="tag">Fusion 360</span><span class="tag">gear design</span><span class="tag">aluminum profile</span></div>
             <div class="result-line">Feb 2026 — ongoing</div>
@@ -370,8 +427,8 @@
       </div>
 
       <div class="spec-card">
-        <div class="spec-media" aria-hidden="true">
-          <img src="assets/images/optimized/dhruva-academy.webp" loading="lazy" decoding="async" alt="Dhruva Academy">
+        <div class="spec-media spec-media--logo">
+          <img src="assets/images/optimized/dhruva-academy.webp" loading="lazy" decoding="async" alt="Dhruva Academy logo">
         </div>
         <div class="spec-content">
           <div class="spec-head"><span>education / robotics</span><span class="status">operational</span></div>
@@ -385,8 +442,8 @@
       </div>
 
       <div class="spec-card">
-        <div class="spec-media" aria-hidden="true">
-          <img src="assets/project4.svg" loading="lazy" decoding="async" alt="Line following bot">
+        <div class="spec-media">
+          <img src="assets/images/line-follower.svg" loading="lazy" decoding="async" alt="Blueprint-style drawing of a line-following robot">
         </div>
         <div class="spec-content">
           <div class="spec-head"><span>line following bot / mechatronics</span><span class="status">1st place</span></div>
@@ -418,7 +475,7 @@
 
       <div class="spec-card">
         <a class="spec-media" href="project-robotics-outreach.html" aria-label="Robotics outreach case study">
-          <img src="assets/project6.svg" loading="lazy" decoding="async" alt="Outreach &amp; mentoring">
+          <img src="assets/images/outreach.svg" loading="lazy" decoding="async" alt="Blueprint-style drawing of a microcontroller workshop kit">
           <div class="media-overlay"><span class="cta">Read case study</span></div>
         </a>
         <div class="spec-content">
@@ -557,7 +614,7 @@
 
     <div class="footer-bottom">
       <span>© 2026 Rajan Lamichhane</span>
-      <span>Built with Fusion 360 energy, not much sleep.</span>
+      <span>Designed in Fusion 360, built in Pokhara.</span>
     </div>
   </div>
 </footer>
